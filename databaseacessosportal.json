@@ -16,5 +16,14 @@
     "Perfil": "ADM",
     "Status": "Ativo"
     "Pais": "Brasil"
+  },
+   {
+    "ID": 3,
+    "Nome": "Vinicius Raimundo",
+    "Email": "vinicius.raimundo@smartfit.com",
+    "Telefone": "11954985853",
+    "Perfil": "ADM",
+    "Status": "Ativo"
+    "Pais": "Brasil"
   }
 ]
