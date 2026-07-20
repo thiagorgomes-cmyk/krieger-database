@@ -46,14 +46,24 @@
   },
    {
     "ID": 6,
-    "Nome": "Leandri Silva",
+    "Nome": "Leandrio Silva",
     "Email": "lesilva@smartfit.com.br",
     "Telefone": "11954985853",
     "Perfil": "ADM",
     "Status": "Ativo"
     "Pais": "Brasil"
+  },
+   {
+    "ID": 7,
+    "Nome": "Thiago Gomes",
+    "Email": "thiago.ra.gomes@gmail.com",
+    "Telefone": "11954985853",
+    "Perfil": "Franqueado",
+    "Status": "Ativo"
+    "Pais": "Brasil"
   }
 ]
+
 
 
 
